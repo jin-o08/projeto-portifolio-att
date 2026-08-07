@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Jin (Jefferson Jhonata Cruz de Oliveira) — Estudante de TI em SC, TEA nível 1, Python & HTML/CSS. Portfólio de projetos web, APIs e automação.">
+    <meta name="author" content="Jin">
+    <title>Jin — Portfólio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="src/css/reset.css">
+    <link rel="stylesheet" href="src/css/estilos.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+
+<body>
+    <!-- Navegação -->
+    <header class="cabecalho">
+        <div class="cabecalho-interno">
+            <a href="#home" class="logo" aria-label="Início">J</a>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="menu" aria-label="Menu principal">
+                <ul>
+                    <li><a href="#home" data-i18n="nav.inicio">Início</a></li>
+                    <li><a href="#sobre" data-i18n="nav.sobre">Sobre</a></li>
+                    <li><a href="#projetos" data-i18n="nav.projetos">Projetos</a></li>
+                    <li><a href="#habilidades" data-i18n="nav.habilidades">Habilidades</a></li>
+                    <li><a href="#contato" data-i18n="nav.contato">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="idioma" role="group" aria-label="Selecionar idioma">
+                <button type="button" class="idioma-btn" data-lang="pt" aria-pressed="true">PT</button>
+                <button type="button" class="idioma-btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero / Início -->
+        <section id="home" class="home">
+            <div class="home-interno">
+                <div class="informacoes reveal">
+                    <span class="ola" data-i18n="home.ola">Olá, eu sou</span>
+                    <h1>Jin <span class="sobrenome">🧩</span></h1>
+                    <h2 class="cargo" data-i18n="home.cargo">Estudante de TI · Desenvolvedor Web em formação</h2>
+                    <p class="bio" data-i18n="home.bio">
+                        Apaixonado por tecnologia, construo projetos web e experimento com
+                        automação, APIs e hardware. Atualmente desenvolvendo meu próprio
+                        agente local do zero.
+                    </p>
+                    <div class="badges">
+                        <span class="badge" data-i18n="badge.local">📍 SC, Brasil</span>
+                        <span class="badge" data-i18n="badge.tea">🧩 TEA nível 1</span>
+                        <span class="badge" data-i18n="badge.freela">💜 Aberto a freelas</span>
+                    </div>
+                    <div class="redes-sociais">
+                        <a href="https://github.com/Jin-o08" target="_blank" rel="noopener"
+                            aria-label="GitHub"><i>GH</i></a>
+                        <a href="https://www.linkedin.com/in/jefferson-oliverjj/" target="_blank" rel="noopener"
+                            aria-label="LinkedIn"><i>in</i></a>
+                        <!-- <a href="https://wa.me/5548984216790" target="_blank" rel="noopener"
+                            aria-label="WhatsApp"><i>WA</i></a> -->
+                        <a href="https://www.instagram.com/the_oliverjj/" target="_blank" rel="noopener"
+                            aria-label="Instagram"><i>IG</i></a>
+                    </div>
+                </div>
+                <div class="container-foto reveal">
+                    <div class="foto sombra-interna">
+                        <img src="src/imagens/foto-perfil-1.png" alt="Foto de perfil do Jin"
+                            onerror="this.style.display='none'">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre -->
+        <section id="sobre" class="secao sobre">
+            <h2 class="titulo reveal" data-i18n="sobre.titulo">Sobre mim</h2>
+            <div class="sobre-conteudo reveal">
+                <p data-i18n="sobre.p1">
+                    Me chamo <strong>Jin</strong> (Jefferson Jhonata Cruz de Oliveira), sou estudante
+                    de Tecnologia da Informação em Santa Catarina. Tenho <strong>TEA nível 1</strong> e
+                    encaro os desafios com lógica, foco e curiosidade — gosto de entender as coisas
+                    funcionando por baixo dos panos, não só usar.
+                </p>
+                <p data-i18n="sobre.p2">
+                    Trabalho com <strong>Python</strong> e <strong>HTML/CSS/JavaScript</strong>, e estou
+                    sempre metendo a mão em projetos novos: do site de portfólio a scripts que
+                    consomem APIs via <code>fetch</code>, passando por páginas web interativas e
+                    projetos de automação. No tempo livre, também curto jogos,
+                    filmes, séries e animes.
+                </p>
+                <p data-i18n="sobre.p3">
+                    Atualmente desenvolvendo meu <strong>agente local</strong> e aberto a trabalhos
+                    freelas em web e automação.
+                </p>
+            </div>
+        </section>
+
+        <!-- Projetos -->
+        <section id="projetos" class="secao projetos">
+            <h2 class="titulo reveal" data-i18n="projetos.titulo">Meus projetos</h2>
+            <div class="container-projetos">
+
+                <article class="projeto reveal">
+                    <div class="thumb">
+                        <img src="src/imagens/projeto-listagem-pokemon.png"
+                            alt="Screenshot do projeto Listagem de Pokémon"
+                            onerror="this.parentElement.classList.add('sem-img')">
+                    </div>
+                    <div class="projeto-info">
+                        <h3>Listagem de Pokémon</h3>
+                        <p data-i18n="proj.pokemon">Catálogo interativo consumindo a PokéAPI com busca e exibição dinâmica.</p>
+                        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <a class="btn-projeto" href="https://github.com/Jin-o08/listagem-de-pokemon"
+                            target="_blank" rel="noopener" data-i18n="proj.ver">Ver no GitHub</a>
+                    </div>
+                </article>
+
+                <article class="projeto reveal">
+                    <div class="thumb">
+                        <img src="src/imagens/projeto-x-men.png"
+                            alt="Screenshot do projeto X-Men"
+                            onerror="this.parentElement.classList.add('sem-img')">
+                    </div>
+                    <div class="projeto-info">
+                        <h3>Projeto X-Men</h3>
+                        <p data-i18n="proj.xmen">Página temática com layout de cards e estilização customizada em CSS.</p>
+                        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <a class="btn-projeto" href="https://github.com/Jin-o08/projeto-x-men"
+                            target="_blank" rel="noopener" data-i18n="proj.ver">Ver no GitHub</a>
+                    </div>
+                </article>
+
+                <article class="projeto reveal">
+                    <div class="thumb">
+                        <img src="src/imagens/imagem-projeto-the-last-of-us.png"
+                            alt="Screenshot do projeto The Last of Us"
+                            onerror="this.parentElement.classList.add('sem-img')">
+                    </div>
+                    <div class="projeto-info">
+                        <h3>The Last of Us</h3>
+                        <p data-i18n="proj.tlou">Homenagem em página única com seções e efeitos visuais em CSS.</p>
+                        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <a class="btn-projeto" href="https://github.com/Jin-o08/projeto-the-last-of-us"
+                            target="_blank" rel="noopener" data-i18n="proj.ver">Ver no GitHub</a>
+                    </div>
+                </article>
+
+                <article class="projeto reveal">
+                    <div class="thumb">
+                        <img src="src/imagens/projeto-gta.png"
+                            alt="Screenshot do projeto GTA V"
+                            onerror="this.parentElement.classList.add('sem-img')">
+                    </div>
+                    <div class="projeto-info">
+                        <h3>Projeto GTA V</h3>
+                        <p data-i18n="proj.gta">Layout temático de jogo com grid e componentes estilizados.</p>
+                        <div class="tags"><span>HTML</span><span>CSS</span></div>
+                        <a class="btn-projeto" href="https://github.com/Jin-o08/projeto-gta-v"
+                            target="_blank" rel="noopener" data-i18n="proj.ver">Ver no GitHub</a>
+                    </div>
+                </article>
+
+                <article class="projeto reveal">
+                    <div class="projeto-info topo">
+                        <h3>fetch-github-api</h3>
+                        <p data-i18n="proj.fetch">Script JS que consome a API do GitHub para listar repositórios dinamicamente.</p>
+                        <div class="tags"><span>JavaScript</span><span>API</span></div>
+                        <a class="btn-projeto" href="https://github.com/Jin-o08/fetch-github-api"
+                            target="_blank" rel="noopener" data-i18n="proj.ver">Ver no GitHub</a>
+                    </div>
+                </article>
+
+                <article class="projeto reveal">
+                    <div class="projeto-info topo">
+                        <h3>Advice Generator</h3>
+                        <p data-i18n="proj.advice">Aplicativo que puxa conselhos aleatórios de uma API pública e exibe na tela.</p>
+                        <div class="tags"><span>CSS</span><span>JavaScript</span><span>API</span></div>
+                        <a class="btn-projeto" href="https://github.com/Jin-o08/advice-generator-app"
+                            target="_blank" rel="noopener" data-i18n="proj.ver">Ver no GitHub</a>
+                    </div>
+                </article>
+
+                <article class="projeto reveal">
+                    <div class="projeto-info topo">
+                        <h3>Desafio Front-end</h3>
+                        <p data-i18n="proj.desafio">Exercício intermediário de HTML, CSS e JS resolvendo layout e interações.</p>
+                        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <a class="btn-projeto" href="https://github.com/Jin-o08/desafio-html-css-js-intermediario"
+                            target="_blank" rel="noopener" data-i18n="proj.ver">Ver no GitHub</a>
+                    </div>
+                </article>
+
+                <article class="projeto reveal">
+                    <div class="projeto-info topo">
+                        <h3>App Previsão do Tempo</h3>
+                        <p data-i18n="proj.clima">Aplicação web que consulta API de clima e mostra condições por cidade.</p>
+                        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <a class="btn-projeto" href="https://github.com/Jin-o08/app-previsao-do-tempo"
+                            target="_blank" rel="noopener" data-i18n="proj.ver">Ver no GitHub</a>
+                    </div>
+                </article>
+
+                <article class="projeto reveal">
+                    <div class="projeto-info topo">
+                        <h3>Projeto HOD</h3>
+                        <p data-i18n="proj.hod">Página de projeto acadêmico com estrutura semântica e estilo próprio.</p>
+                        <div class="tags"><span>HTML</span><span>CSS</span></div>
+                        <a class="btn-projeto" href="https://github.com/Jin-o08/projeto-hod"
+                            target="_blank" rel="noopener" data-i18n="proj.ver">Ver no GitHub</a>
+                    </div>
+                </article>
+
+                <article class="projeto reveal">
+                    <div class="thumb">
+                        <img src="src/imagens/elsword-capa.jpg"
+                            alt="Screenshot do projeto Elsword"
+                            onerror="this.parentElement.classList.add('sem-img')">
+                    </div>
+                    <div class="projeto-info">
+                        <h3>Guia de Personagens Elsword</h3>
+                        <p data-i18n="proj.elsword">Site interativo sobre as classes do personagem Elsword. Cards clicáveis que abrem as informações de cada classe via manipulação de DOM, com toggle de tema claro/escuro e layout responsivo. Projeto de estudo em HTML, CSS e JavaScript puro.</p>
+                        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <a class="btn-projeto" href="#" target="_blank" rel="noopener" data-i18n="proj.ver">Ver no GitHub</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Habilidades -->
+        <section class="secao habilidades" id="habilidades">
+            <h2 class="titulo reveal" data-i18n="habilidades.titulo">Habilidades</h2>
+            <div class="container-habilidades">
+                <div class="habilidade-wrap" style="--i: 0">
+                    <div class="habilidade">
+                        <div class="habilidade-topo">
+                            <i class="devicon-html5-plain colored"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="barra-nivel"><div class="nivel" style="--nivel: 90%"></div></div>
+                    </div>
+                </div>
+                <div class="habilidade-wrap" style="--i: 1">
+                    <div class="habilidade">
+                        <div class="habilidade-topo">
+                            <i class="devicon-css3-plain colored"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="barra-nivel"><div class="nivel" style="--nivel: 85%"></div></div>
+                    </div>
+                </div>
+                <div class="habilidade-wrap" style="--i: 2">
+                    <div class="habilidade">
+                        <div class="habilidade-topo">
+                            <i class="devicon-javascript-plain colored"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="barra-nivel"><div class="nivel" style="--nivel: 75%"></div></div>
+                    </div>
+                </div>
+                <div class="habilidade-wrap" style="--i: 3">
+                    <div class="habilidade">
+                        <div class="habilidade-topo">
+                            <i class="devicon-python-plain colored"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="barra-nivel"><div class="nivel" style="--nivel: 60%"></div></div>
+                    </div>
+                </div>
+                <div class="habilidade-wrap" style="--i: 4">
+                    <div class="habilidade">
+                        <div class="habilidade-topo">
+                            <i class="devicon-git-plain colored"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="barra-nivel"><div class="nivel" style="--nivel: 70%"></div></div>
+                    </div>
+                </div>
+                <div class="habilidade-wrap" style="--i: 5">
+                    <div class="habilidade">
+                        <div class="habilidade-topo">
+                            <i class="devicon-github-original"></i>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="barra-nivel"><div class="nivel" style="--nivel: 70%"></div></div>
+                    </div>
+                </div>
+                <div class="habilidade-wrap" style="--i: 6">
+                    <div class="habilidade">
+                        <div class="habilidade-topo">
+                            <i class="devicon-vscode-plain colored"></i>
+                            <span>VS Code</span>
+                        </div>
+                        <div class="barra-nivel"><div class="nivel" style="--nivel: 95%"></div></div>
+                    </div>
+                </div>
+                <div class="habilidade-wrap" style="--i: 7">
+                    <div class="habilidade">
+                        <div class="habilidade-topo">
+                            <i class="devicon-windows8-original colored"></i>
+                            <span>Windows</span>
+                        </div>
+                        <div class="barra-nivel"><div class="nivel" style="--nivel: 90%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" class="secao contato">
+            <h2 class="titulo reveal" data-i18n="contato.titulo">Vamos conversar?</h2>
+            <p class="contato-texto reveal" data-i18n="contato.texto">
+                Abrigo freelas, colaborações e trocas de conhecimento. Me chama por onde for mais fácil.
+            </p>
+            <div class="contato-links reveal">
+                <a class="btn-contato" href="mailto:Jefferson.oliverjj@outlook.com" rel="noopener" data-i18n="contato.email">Jefferson.oliverjj@outlook.com</a>
+                <a class="btn-contato" href="https://www.linkedin.com/in/jefferson-oliverjj/" target="_blank"
+                    rel="noopener" data-i18n="contato.linkedin">LinkedIn</a>
+                <a class="btn-contato" href="https://github.com/Jin-o08" target="_blank" rel="noopener" data-i18n="contato.github">GitHub</a>
+                <a class="btn-contato" href="https://www.instagram.com/the_oliverjj/" target="_blank"
+                    rel="noopener" data-i18n="contato.instagram">Instagram</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p data-i18n="footer.feito">Feito por <strong>Jin</strong> 🧩 — 2026</p>
+        <p class="creditos" data-i18n="footer.tech">Tecnologias: HTML, CSS e JavaScript</p>
+    </footer>
+
+    <div id="neural-background" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js"></script>
+    <script src="src/js/index.js"></script>
+    <script>
+        new p5((p) => {
+            let nodes = [];
+            p.setup = () => {
+                let canvas = p.createCanvas(p.windowWidth, p.windowHeight);
+                canvas.parent('neural-background');
+                for(let i=0; i<70; i++) nodes.push({x:p.random(p.width), y:p.random(p.height), vx:p.random(-0.3,0.3), vy:p.random(-0.3,0.3)});
+            };
+            p.draw = () => {
+                p.clear();
+                nodes.forEach((n, i) => {
+                    n.x += n.vx; n.y += n.vy;
+                    if(n.x < 0 || n.x > p.width) n.vx *= -1;
+                    if(n.y < 0 || n.y > p.height) n.vy *= -1;
+                    p.noStroke(); p.fill(0, 238, 162, 120); p.ellipse(n.x, n.y, 3);
+                    let near = nodes.map((o, idx) => ({d: p.dist(n.x, n.y, o.x, o.y), n:o})).filter(o => o.d < 220).sort((a,b) => a.d - b.d).slice(1, 3);
+                    near.forEach(o => {
+                        p.stroke(158, 0, 255, p.map(o.d, 0, 220, 80, 0));
+                        p.line(n.x, n.y, o.n.x, o.n.y);
+                    });
+                });
+            };
+            p.windowResized = () => {
+                p.resizeCanvas(p.windowWidth, p.windowHeight);
+            };
+        });
+    </script>
+</body>
+
+</html>
