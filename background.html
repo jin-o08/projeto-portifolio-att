@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { margin: 0; padding: 0; overflow: hidden; background: #0d0a14; }
+    canvas { display: block; }
+  </style>
+</head>
+<body>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js"></script>
+  <script>
+    let nodes = [];
+    const NUM_NODES = 60;
+    const MAX_DIST = 200;
+
+    function setup() {
+      createCanvas(windowWidth, windowHeight);
+      for (let i = 0; i < NUM_NODES; i++) nodes.push(new Node());
+    }
+
+    function draw() {
+      background(13, 10, 20);
+      for (let i = 0; i < nodes.length; i++) {
+        nodes[i].update();
+        nodes[i].show();
+        let neighbors = [];
+        for (let j = 0; j < nodes.length; j++) {
+          if (i === j) continue;
+          let d = dist(nodes[i].x, nodes[i].y, nodes[j].x, nodes[j].y);
+          if (d < MAX_DIST) neighbors.push({dist: d, node: nodes[j]});
+        }
+        neighbors.sort((a, b) => a.dist - b.dist);
+        for (let k = 0; k < Math.min(neighbors.length, 2); k++) {
+          let n = neighbors[k];
+          stroke(158, 0, 255, map(n.dist, 0, MAX_DIST, 100, 0));
+          line(nodes[i].x, nodes[i].y, n.node.x, n.node.y);
+        }
+      }
+    }
+
+    class Node {
+      constructor() {
+        this.x = random(width); this.y = random(height);
+        this.vx = random(-0.3, 0.3); this.vy = random(-0.3, 0.3);
+      }
+      update() {
+        this.x += this.vx; this.y += this.vy;
+        if (this.x < 0 || this.x > width) this.vx *= -1;
+        if (this.y < 0 || this.y > height) this.vy *= -1;
+      }
+      show() {
+        noStroke();
+        fill(0, 238, 162, 180);
+        ellipse(this.x, this.y, 3);
+      }
+    }
+  </script>
+</body>
+</html>
