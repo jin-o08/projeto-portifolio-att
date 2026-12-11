@@ -17,7 +17,7 @@
 
 ## 👾 Sobre mim
 
-Oi! Eu sou **Jin** — Jefferson Jhonata Cruz de Oliveira —, estudante de Tecnologia da Informação em Santa Catarina e desenvolvedor web em formação. Gosto de entender como as coisas funcionam por baixo dos panos e transformar ideias em experiências digitais.
+Oi! Eu sou **Jin** — Jefferson Jhonata Cruz de Oliveira —, estudante de Análise e Desenvolvimento de Sistemas em Santa Catarina e desenvolvedor web em formação. Gosto de entender como as coisas funcionam por baixo dos panos e transformar ideias em experiências digitais.
 
 No meu caminho de aprendizado, crio projetos com **HTML, CSS, JavaScript, React, TypeScript e Python**. Já explorei páginas temáticas, aplicações que consomem APIs, interfaces interativas e experiências visuais. Também estudo automação e desenvolvimento web.
 
