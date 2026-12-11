@@ -57,8 +57,9 @@ No meu caminho de aprendizado, crio projetos com **HTML, CSS, JavaScript, React,
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jin-o08&show_icons=true&hide_border=true&title_color=00EEA2&icon_color=9E00FF&text_color=c9d1d9&bg_color=0d1117&locale=pt-br" alt="Estatísticas do GitHub do Jin" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jin-o08&layout=compact&hide_border=true&title_color=00EEA2&text_color=c9d1d9&bg_color=0d1117&locale=pt-br" alt="Linguagens mais usadas nos repositórios do Jin" />
+🚧 **Meus projetos e atividades estão sempre evoluindo.** Acesse meu perfil para ver os repositórios e as contribuições mais recentes.
+
+[![Explorar meus repositórios](https://img.shields.io/badge/Explorar%20meus-reposit%C3%B3rios-00EEA2?style=for-the-badge&logo=github&logoColor=111111)](https://github.com/Jin-o08?tab=repositories)
 
 </div>
 
