@@ -1,4 +1,3 @@
-// Menu mobile: abre/fecha o menu de navegação em telas pequenas
 const menuToggle = document.querySelector('.menu-toggle');
 const menu = document.querySelector('.menu');
 
@@ -8,7 +7,6 @@ if (menuToggle && menu) {
         menuToggle.setAttribute('aria-expanded', String(aberto));
     });
 
-    // Fecha o menu ao clicar em um link
     menu.querySelectorAll('a').forEach(link => {
         link.addEventListener('click', () => {
             menu.classList.remove('aberto');
@@ -17,7 +15,6 @@ if (menuToggle && menu) {
     });
 }
 
-// Animação de entrada: revela elementos com .reveal quando entram na tela
 const revelar = document.querySelectorAll('.reveal');
 
 if ('IntersectionObserver' in window) {
@@ -32,11 +29,10 @@ if ('IntersectionObserver' in window) {
 
     revelar.forEach(el => observer.observe(el));
 } else {
-    // Fallback: mostra tudo se o navegador não suportar IntersectionObserver
     revelar.forEach(el => el.classList.add('visivel'));
 }
 
-/* ===== Troca de idioma (PT / EN) ===== */
+
 const textos = {
     pt: {
         'nav.inicio': 'Início',
@@ -164,7 +160,6 @@ botoesIdioma.forEach(b => {
     b.addEventListener('click', () => aplicarIdioma(b.dataset.lang));
 });
 
-// Restaura a escolha salva (ou PT por padrão)
 let langSalvo = 'pt';
 try { langSalvo = localStorage.getItem(CHAVE) || 'pt'; } catch (e) {}
 aplicarIdioma(langSalvo);

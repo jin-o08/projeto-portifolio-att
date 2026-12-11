@@ -1,4 +1,4 @@
-/* ===== Variáveis e base ===== */
+
 :root {
     --bg: #0d0a14;
     --bg-2: #15101f;
@@ -40,7 +40,7 @@ a {
     text-decoration: none;
 }
 
-/* ===== Cabeçalho / Navegação ===== */
+
 .cabecalho {
     position: sticky;
     top: 0;
@@ -118,7 +118,7 @@ a {
     transition: 0.3s;
 }
 
-/* ===== Seletor de idioma ===== */
+
 .idioma {
     display: flex;
     gap: 4px;
@@ -153,7 +153,7 @@ a {
     box-shadow: 0 2px 10px rgba(158, 0, 255, 0.35);
 }
 
-/* ===== Seções ===== */
+
 .secao {
     max-width: var(--max);
     margin: 0 auto;
@@ -194,7 +194,7 @@ a {
     }
 }
 
-/* ===== Hero ===== */
+
 .home {
     max-width: var(--max);
     margin: 0 auto;
@@ -317,7 +317,7 @@ a {
     animation: gradient-animation 6s ease infinite;
 }
 
-/* ===== Sobre ===== */
+
 .sobre-conteudo {
     max-width: 760px;
     margin: 0 auto;
@@ -340,7 +340,7 @@ a {
     color: var(--roxo-claro);
 }
 
-/* ===== Projetos ===== */
+
 .container-projetos {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -439,7 +439,7 @@ a {
     background: var(--destaque);
 }
 
-/* ===== Habilidades ===== */
+
 .grid-habilidades {
     list-style: none;
     margin: 0 auto;
@@ -467,7 +467,7 @@ a {
     transform: translateY(-3px);
 }
 
-/* ===== Contato ===== */
+
 .contato {
     text-align: center;
 }
@@ -500,7 +500,7 @@ a {
     transform: translateY(-3px);
 }
 
-/* ===== Rodapé ===== */
+
 .rodape {
     text-align: center;
     padding: 32px 24px;
@@ -515,7 +515,7 @@ a {
     margin: 4px 0 0;
 }
 
-/* ===== Animação de entrada ===== */
+
 .reveal {
     opacity: 0;
     transform: translateY(24px);
@@ -533,7 +533,7 @@ a {
     100% { background-position: 0% 50%; }
 }
 
-/* ===== Responsivo ===== */
+
 @media (max-width: 900px) {
     .home-interno {
         flex-direction: column-reverse;
@@ -621,7 +621,7 @@ a {
     }
 }
 
-/* ===== Barras de habilidades (devicon + nível animado) ===== */
+
 .container-habilidades {
     margin-top: 28px;
     display: grid;
