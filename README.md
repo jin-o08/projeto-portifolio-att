@@ -70,7 +70,7 @@ Aberto a **freelas**, colaborações e boas conversas sobre tecnologia. Pode me 
 - 💻 [GitHub](https://github.com/Jin-o08)
 - 💼 [LinkedIn](https://www.linkedin.com/in/jefferson-oliverjj/)
 - 📧 [Email](mailto:Jefferson.oliverjj@outlook.com)
-- 📸 [Instagram](https://www.instagram.com/the_oliverjj/)
+- 📸 [Instagram]([https://www.instagram.com/the_oliverjj/](https://www.instagram.com/dev_oliverjj?jplx=Mmp5N2VmcTQ4bml0))
 
 <div align="center">
 
