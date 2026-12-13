@@ -3,7 +3,7 @@
 <div align="center">
 
 <!-- Animação de apresentação -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00EEA2&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+o+Jin+%F0%9F%91%8B;Estudante+de+TI+%7C+Desenvolvedor+Web+em+forma%C3%A7%C3%A3o;Transformando+curiosidade+em+projetos+%F0%9F%92%BB;Explorando+interfaces%2C+APIs+e+novas+ideias+%E2%9C%A8" alt="Animação de apresentação do Jin" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00EEA2&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+o+Jin+%F0%9F%91%8B;Estudante+de+ADS+%7C+Desenvolvedor+Web+em+forma%C3%A7%C3%A3o;Transformando+curiosidade+em+projetos+%F0%9F%92%BB;Explorando+interfaces%2C+APIs+e+novas+ideias+%E2%9C%A8" alt="Animação de apresentação do Jin" />
 
 ### Tecnologia, criatividade e um toque de energia neon.
 
@@ -17,7 +17,7 @@
 
 ## 👾 Sobre mim
 
-Oi! Eu sou **Jin** — Jefferson Jhonata Cruz de Oliveira —, estudante de Tecnologia da Informação em Santa Catarina e desenvolvedor web em formação. Gosto de entender como as coisas funcionam por baixo dos panos e transformar ideias em experiências digitais.
+Oi! Eu sou **Jin** — Jefferson Jhonata Cruz de Oliveira —, estudante de **Análise e Desenvolvimento de Sistemas (ADS)** em Santa Catarina e desenvolvedor web em formação. Gosto de entender como as coisas funcionam por baixo dos panos e transformar ideias em experiências digitais.
 
 No meu caminho de aprendizado, crio projetos com **HTML, CSS, JavaScript, React, TypeScript e Python**. Já explorei páginas temáticas, aplicações que consomem APIs, interfaces interativas e experiências visuais. Também estudo automação e desenvolvimento web.
 
@@ -42,14 +42,14 @@ No meu caminho de aprendizado, crio projetos com **HTML, CSS, JavaScript, React,
 
 | Projeto | Um pouco sobre | Tecnologias |
 | --- | --- | --- |
-| [Sakura Sushi App](https://github.com/jin-o08/sakura-sushi-app-react) | App de restaurante japonês com interface organizada em componentes. | React, JavaScript, CSS |
+| [Jurassic Lab](https://github.com/jin-o08/jurassic-lab) | Experi?ncia web tem?tica inspirada no universo dos dinossauros. | TypeScript, tecnologias web, 3D |
+| [Sakura Sushi App](https://github.com/jin-o08/sakura-sushi-app-react) | App de restaurante japon?s com interface organizada em componentes. | React, JavaScript, CSS |
+| [Sigma FitWear](https://github.com/Jin-o08/sigma-fitwear) | Projeto de loja virtual de camisetas. | HTML, CSS, JavaScript |
 | [Listagem de Pokémon](https://github.com/Jin-o08/listagem-de-pokemon) | Catálogo interativo com busca e dados da PokéAPI. | HTML, CSS, JavaScript, API |
 | [Fetch GitHub API](https://github.com/Jin-o08/fetch-github-api) | Consulta a API do GitHub para listar repositórios. | JavaScript, API |
 | [Advice Generator](https://github.com/Jin-o08/advice-generator-app) | Aplicação que apresenta conselhos obtidos de uma API pública. | CSS, JavaScript, API |
 | [Previsão do Tempo](https://github.com/Jin-o08/app-previsao-do-tempo) | Consulta condições do tempo por cidade. | HTML, CSS, JavaScript, API |
-| [Jurassic Lab](https://github.com/jin-o08/jurassic-lab) | Experiência web temática inspirada no universo dos dinossauros. | TypeScript, tecnologias web, 3D |
 | [Projeto X-Men](https://github.com/Jin-o08/projeto-x-men) | Página temática com cards e estilo personalizado. | HTML, CSS, JavaScript |
-| [Sigma FitWear](https://github.com/Jin-o08/sigma-fitwear) | Projeto de loja virtual de camisetas. | HTML, CSS, JavaScript |
 
 ✨ Também tenho projetos inspirados em **The Last of Us**, **GTA V** e outros universos que curto explorar.
 
@@ -57,8 +57,9 @@ No meu caminho de aprendizado, crio projetos com **HTML, CSS, JavaScript, React,
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jin-o08&show_icons=true&hide_border=true&title_color=00EEA2&icon_color=9E00FF&text_color=c9d1d9&bg_color=0d1117&locale=pt-br" alt="Estatísticas do GitHub do Jin" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jin-o08&layout=compact&hide_border=true&title_color=00EEA2&text_color=c9d1d9&bg_color=0d1117&locale=pt-br" alt="Linguagens mais usadas nos repositórios do Jin" />
+🚧 **Meus projetos e atividades estão sempre evoluindo.** Acesse meu perfil para ver os repositórios e as contribuições mais recentes.
+
+[![Explorar meus repositórios](https://img.shields.io/badge/Explorar%20meus-reposit%C3%B3rios-00EEA2?style=for-the-badge&logo=github&logoColor=111111)](https://github.com/Jin-o08?tab=repositories)
 
 </div>
 
